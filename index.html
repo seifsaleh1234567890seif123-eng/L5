@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Blog Cards with Hover Text</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    background-color: #e6eef5;
+    margin: 40px 20px;
+    text-align: center;
+    color: #222;
+  }
+  h2 {
+    margin-bottom: 40px;
+    font-weight: 600;
+  }
+  .blogs {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+  }
+  .blog-card {
+    background-color: white;
+    width: 300px;
+    border-radius: 6px;
+    box-shadow: 0 3px 12px rgb(0 0 0 / 0.1);
+    overflow: hidden;
+    cursor: pointer;
+    text-align: left;
+    position: relative;
+  }
+  .blog-card img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    display: block;
+  }
+  .label {
+    position: absolute;
+    top: 16px;
+    left: 15px;
+    background-color: #252a3a;
+    color: white;
+    padding: 4px 10px;
+    font-size: 12px;
+    border-radius: 20px;
+    z-index: 2;
+  }
+
+  /* طبقة النص الظاهرة على الصورة عند hover */
+  .hover-text {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 160px;
+    width: 100%;
+    background-color: rgba(37, 42, 58, 0.8);
+    color: white;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0 15px;
+    text-align: center;
+    font-size: 15px;
+    line-height: 1.4;
+    font-weight: 600;
+    z-index: 3;
+  }
+  .blog-card:hover .hover-text {
+    opacity: 1;
+  }
+
+  .title {
+    font-size: 16px;
+    font-weight: 700;
+    margin: 12px 15px 6px;
+  }
+  .desc {
+    font-size: 14px;
+    color: #555;
+    margin: 0 15px 20px;
+    min-height: 46px;
+  }
+  .read {
+    font-weight: 600;
+    font-size: 14px;
+    color: #7a9afb;
+    margin: 0 15px 18px;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+  }
+  .read svg {
+    width: 16px;
+    height: 16px;
+    fill: #7a9afb;
+  }
+</style>
+</head>
+<body>
+
+<h2>Our latest blog posts</h2>
+
+<div class="blogs">
+  
+  <div class="blog-card">
+    <img src="WhatsApp Image 2025-11-01 at 18.13.51_3941766b.jpg" alt="Remote Work" />
+    <div class="label">How-to</div>
+    <div class="hover-text">Your guide to work remotely from home</div>
+    <div class="title">Your guide to work remotely from home</div>
+    <div class="desc">Lorem ipsum dolor sit amet consectetur adipisicing elit. Nobis, quisquam id?</div>
+    <div class="read">READ
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9 18l6-6-6-6" /></svg>
+    </div>
+  </div>
+
+  <div class="blog-card">
+    <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=400&q=60" alt="Travel" />
+    <div class="label">Blog</div>
+    <div class="hover-text">Summer Traveling Adventures</div>
+    <div class="title">Summer Traveling Adventures</div>
+    <div class="desc">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Fuga, iste.</div>
+    <div class="read">READ
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9 18l6-6-6-6" /></svg>
+    </div>
+  </div>
+
+  <div class="blog-card">
+    <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=400&q=60" alt="Books" />
+    <div class="label">Blog</div>
+    <div class="hover-text">The best books to inspire kids</div>
+    <div class="title">The best books to inspire kids</div>
+    <div class="desc">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Vitae!</div>
+    <div class="read">READ
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9 18l6-6-6-6" /></svg>
+    </div>
+  </div>
+
+</div>
+
+</body>
+</html>
